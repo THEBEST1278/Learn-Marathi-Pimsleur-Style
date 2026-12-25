@@ -12,7 +12,5 @@ the same license.
 
 Full license text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
-The songs are traditional nursery rhymes (मछली जल की रानी है, आलू-कचालू) or written for this course;
-सारे जहाँ से अच्छा is by Muhammad Iqbal (1904) and the couplets are by Kabir (15th century), both in the
-public domain. Psalm 23 is quoted from the old Marathi Bible (Marathi O.V.), a translation more than a century
-old that is widely treated as public domain; see docs/REVIEW.md.
+The songs (मन, मान; ये रे ये रे पावसा; अडगुलं मडगुलं; वृक्षवल्ली आम्हां सोयरे; परमेश्वर माझा मेंढपाळ आहे) are traditional,
+old enough to be free to use, or written for this course; app/songs.js says which.
