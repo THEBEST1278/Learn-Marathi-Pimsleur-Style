@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 867 recorded so far.
+For a man: these are the forms a man says. 0 of 883 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1057,3 +1057,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `6da3468b13` | सर्दी | sardee | example for र्: a cold |  |
 | `14f124e093` | र्‍या | r‍yaa | name of र्‍या (letter) |  |
 | `ab5e5886c9` | दुसर्‍या | dusar‍yaa | example for र्‍या: (of) the other |  |
+
+## Short texts
+
+| File name | Marathi | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `b34d385e59` | उघडं आहे | ughDa aahe | Signs in town: Open |  |
+| `8e28444489` | आज बंद आहे | aadz band aahe | Signs in town: Closed today |  |
+| `80b23004b0` | बाहेर जायचा रस्ता | baaher dzaaytsaa rastaa | Signs in town: Exit |  |
+| `4586a09cd9` | टॉयलेट | TawyleT | Signs in town: Toilet |  |
+| `491ea578b0` | मेडिकल | meDikal | Signs in town: Pharmacy |  |
+| `a78f64f580` | नमस्कार! माफ कर, उशीर झाला. | namaskaar! maaf kar, usheer dzhaalaa. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `efc14db967` | खूप पाऊस पडतोय. | khoop paa-oos paDtoy. | A friend who's late: It's raining a lot. |  |
+| `dedc26b0ed` | मी बसमध्ये आहे. | mee basamdhye aahe. | A friend who's late: I'm on the bus. |  |
+| `72feca069d` | मी दहा मिनिटांत कॅफेमध्ये येतोय. | mee dahaa miniTaat kæfemdhye yetoy. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `72bc902f47` | मला खूप भूक लागली आहे! नंतर भेटू! | malaa khoop bhook laaglee aahe! nantar bheToo! | A friend who's late: I'm very hungry! See you soon! |  |
+| `fa467a2613` | एके दिवशी राधा बाजारात गेली. | eke divshee raadhaa baadzaaraat gelee. | The lost wallet: One day Radha went to the market. |  |
+| `b4aef1784e` | अचानक ती म्हणाली: "माझं पाकीट कुठे आहे?" | atsaanak tee mhaNaalee: "maadzha paakeeT kuThe aahe?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `9eed2495a1` | तिला खूप काळजी वाटली. | tilaa khoop kaaLjee vaaTlee. | The lost wallet: She was very worried. |  |
+| `3548066c10` | एक माणूस म्हणाला: "हे तुमचं पाकीट आहे का?" | ek maaNoos mhaNaalaa: "he tumtsa paakeeT aahe kaa?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `351825d795` | "हो! धन्यवाद!" राधा म्हणाली. | "ho! dhanyavaad!" raadhaa mhaNaalee. | The lost wallet: “Yes! Thank you!” said Radha. |  |
+| `b177cac54e` | शेवटी ती खूश झाली. "देवाची कृपा!" | shevTee tee khoosh dzhaalee. "devaachee krupaa!" | The lost wallet: In the end she was happy. “Thank God!” |  |

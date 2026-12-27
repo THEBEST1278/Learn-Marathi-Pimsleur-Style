@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 867 recorded so far.
+For a woman: these are the forms a woman says. 0 of 900 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1057,3 +1057,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `6da3468b13` | सर्दी | sardee | example for र्: a cold |  |
 | `14f124e093` | र्‍या | r‍yaa | name of र्‍या (letter) |  |
 | `ab5e5886c9` | दुसर्‍या | dusar‍yaa | example for र्‍या: (of) the other |  |
+
+## Short texts
+
+| File name | Marathi | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `b34d385e59` | उघडं आहे | ughDa aahe | Signs in town: Open |  |
+| `8e28444489` | आज बंद आहे | aadz band aahe | Signs in town: Closed today |  |
+| `80b23004b0` | बाहेर जायचा रस्ता | baaher dzaaytsaa rastaa | Signs in town: Exit |  |
+| `4586a09cd9` | टॉयलेट | TawyleT | Signs in town: Toilet |  |
+| `491ea578b0` | मेडिकल | meDikal | Signs in town: Pharmacy |  |
+| `7bff375d2d` | नमस्कार! माझं नाव मीरा आहे. | namaskaar! maadzha naav meeraa aahe. | Meera introduces herself: Hello! My name is Meera. |  |
+| `a655ac4c01` | मी मुंबईत राहते. | mee mumba-eet raahte. | Meera introduces herself: I live in Mumbai. |  |
+| `718ccb0a8f` | मी तीस वर्षांची आहे, आणि मी शिक्षिका आहे. | mee tees varshaachee aahe, aaNi mee shikshikaa aahe. | Meera introduces herself: I'm thirty, and I'm a teacher. |  |
+| `3739f49602` | माझं लग्न झालं आहे, आणि मला दोन मुलं आहेत. | maadzha lagna dzhaala aahe, aaNi malaa don mula aahet. | Meera introduces herself: I'm married and I have two children. |  |
+| `bf925d7db9` | बाजारात जा, प्लीज. | baadzaaraat dzaa, pleedz. | A shopping list: Please go to the market. |  |
+| `cf532cf677` | आपल्याला ब्रेड, दूध आणि अंडी हवी आहेत. | aaplyaalaa breD, doodh aaNi anDee havee aahet. | A shopping list: We need bread, milk and eggs. |  |
+| `75777bf6f9` | आणि एक किलो टोमॅटो. | aaNi ek kilo TomæTo. | A shopping list: And a kilo of tomatoes. |  |
+| `f12de668f9` | मासे घेऊ नको, खूप महाग आहेत. | maase ghe-oo nako, khoop mahaag aahet. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `5a7f5a28fc` | धन्यवाद! संध्याकाळी भेटू. | dhanyavaad! sandhyaakaaLee bheToo. | A shopping list: Thank you! See you this evening. |  |
+| `95743223a3` | नमस्कार! मी आता पुण्यात आहे. | namaskaar! mee aataa puNyaat aahe. | A message from Pune: Hi! I'm in Pune now. |  |
+| `aede33e43d` | मी पहिल्यांदाच इथे आले, खूप सुंदर आहे. | mee pahilyaandaats ithe aale, khoop sundar aahe. | A message from Pune: This is my first time here, and it's very beautiful. |  |
+| `5b8e94b35a` | काल मी संग्रहालयात गेले. | kaal mee sangrahaalyaat gele. | A message from Pune: Yesterday I went to the museum. |  |
+| `4d43d75fe0` | जेवण खूप छान आहे, आणि स्वस्त आहे. | jevaN khoop chhaan aahe, aaNi svasta aahe. | A message from Pune: The food is very good, and it's cheap. |  |
+| `7035e042dc` | उद्या पाऊस पडेल, म्हणून मी हॉटेलमध्ये राहणार. | udyaa paa-oos paDel, mhaNoon mee hawTelamdhye raahNaar. | A message from Pune: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `030ac4855a` | मला तुझी आठवण येते! | malaa tujhee aaThvaN yete! | A message from Pune: I miss you! |  |
+| `6f6cb39436` | नमस्कार, बाळा! आज कसा आहेस? | namaskaar, baaLaa! aadz kasaa aahes? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `05fd2db1b3` | नमस्कार, बाळा! आज कशी आहेस? | namaskaar, baaLaa! aadz kashee aahes? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `98632e0d49` | आई म्हणते, तुला ताप आहे. | aa-ee mhaNte, tulaa taap aahe. | A message from Grandma: Your mum says you have a fever. |  |
+| `2c47b9cd12` | चहा पी आणि खूप झोप. | chahaa pee aaNi khoop dzhop. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `3c2a752127` | उद्या कामाला जाऊ नको. | udyaa kaamaalaa dzaa-oo nako. | A message from Grandma: Don't go to work tomorrow. |  |
+| `1c9a87f1b0` | लवकर बरा हो! देव तुझं भलं करो! | lavkar baraa ho! dev tudzha bhala karo! | A message from Grandma: Get well soon. God bless you! |  |
+| `979a7b77d8` | लवकर बरी हो! देव तुझं भलं करो! | lavkar baree ho! dev tudzha bhala karo! | A message from Grandma: Get well soon. God bless you! |  |
+| `fa467a2613` | एके दिवशी राधा बाजारात गेली. | eke divshee raadhaa baadzaaraat gelee. | The lost wallet: One day Radha went to the market. |  |
+| `b4aef1784e` | अचानक ती म्हणाली: "माझं पाकीट कुठे आहे?" | atsaanak tee mhaNaalee: "maadzha paakeeT kuThe aahe?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `9eed2495a1` | तिला खूप काळजी वाटली. | tilaa khoop kaaLjee vaaTlee. | The lost wallet: She was very worried. |  |
+| `3548066c10` | एक माणूस म्हणाला: "हे तुमचं पाकीट आहे का?" | ek maaNoos mhaNaalaa: "he tumtsa paakeeT aahe kaa?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `351825d795` | "हो! धन्यवाद!" राधा म्हणाली. | "ho! dhanyavaad!" raadhaa mhaNaalee. | The lost wallet: “Yes! Thank you!” said Radha. |  |
+| `b177cac54e` | शेवटी ती खूश झाली. "देवाची कृपा!" | shevTee tee khoosh dzhaalee. "devaachee krupaa!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -848,3 +848,26 @@ return {
   "ॲलर्जी": L("an allergy", ["allergic"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "बसमध्ये": { en: "on the bus", match: ["on the bus"] },
+  "कॅफेमध्ये": { en: "at the café", match: ["at the café"] },
+  "येतोय": { en: "(I'm) coming (a man)", match: [] },
+  "प्लीज": { en: "please", match: ["please"] },
+  "आपल्याला": { en: "to us (we need)", match: [] },
+  "ब्रेड": { en: "bread", match: ["bread"] },
+  "अंडी": { en: "eggs", match: ["eggs"] },
+  "घेऊ": { en: "(don't) take, buy", match: ["buy"] },
+  "संग्रहालयात": { en: "to the museum", match: ["the museum"] },
+  "म्हणते": { en: "(she) says", match: ["says"] },
+  "पी": { en: "drink!", match: ["drink"] },
+  "कामाला": { en: "to work", match: ["work"] },
+  "जाऊ": { en: "(don't) go", match: ["go"] },
+  "राधा": { en: "Radha (a name)", match: ["radha"] },
+  "म्हणाली": { en: "(she) said", match: ["said"] },
+  "तिला": { en: "to her", match: [] },
+  "वाटली": { en: "felt", match: [] },
+  "माणूस": { en: "a man, a person", match: ["a man"] },
+  "म्हणाला": { en: "(he) said", match: ["said"] },
+});
